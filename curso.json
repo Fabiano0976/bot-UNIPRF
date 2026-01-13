@@ -1,0 +1,23 @@
+{
+  "min_acertos": 2,
+  "aulas": {
+    "1": {
+      "titulo": "Modulação de Rádio",
+      "texto": "• Identificação: QRA + patente\\n• Comunicação clara e objetiva\\n• Evitar flood\\n• Usar canal correto\\n• Código Q básico"
+    }
+  },
+  "quizzes": {
+    "1": [
+      {
+        "q": "Na modulação, o mais importante é:",
+        "op": { "A": "Falar rápido", "B": "Ser claro e objetivo", "C": "Usar gírias", "D": "Falar alto" },
+        "a": "B"
+      },
+      {
+        "q": "Disciplina no rádio significa:",
+        "op": { "A": "Evitar flood e não interromper", "B": "Falar qualquer coisa", "C": "Usar caps lock sempre", "D": "Mandar meme" },
+        "a": "A"
+      }
+    ]
+  }
+}

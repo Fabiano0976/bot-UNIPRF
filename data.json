@@ -1,0 +1,435 @@
+{
+  "users": {
+    "800130092973948988": {
+      "curso": "Formação Básica PRF",
+      "turma": null,
+      "quizId": "1",
+      "index": 0,
+      "score": 0,
+      "answers": {},
+      "finished": {},
+      "finalResult": null,
+      "modulo": "Conduta",
+      "quiz": null,
+      "quizIndex": 0,
+      "pontos": 19,
+      "acertos": 0,
+      "erros": 0,
+      "threadId": null,
+      "status": "APROVADO",
+      "quizNum": null,
+      "quizShuffled": null,
+      "quizTotal": 0,
+      "lastQuizNum": 2,
+      "lastAttemptAt": 1768120632658,
+      "retakeAllowedByStaff": false,
+      "lastTryAt": 1768188115682,
+      "courseName": "Formação Básica PRF",
+      "moduleKey": "conduta",
+      "progress": {
+        "conduta": {
+          "status": "in_progress",
+          "lastAttemptAt": 1768282271924,
+          "cooldownUntil": 1768284071924,
+          "pendingAt": null,
+          "approvedAt": null,
+          "reprovedAt": null,
+          "total": 20,
+          "submissions": {}
+        }
+      },
+      "session": {
+        "type": "text_quiz",
+        "moduleKey": "conduta",
+        "quizId": "1",
+        "index": 0,
+        "total": 20,
+        "questions": [
+          {
+            "q": "Explique como corrigir um colega que está errando sem desrespeitar hierarquia/conduta."
+          },
+          {
+            "q": "Descreva como você se apresenta ao iniciar uma interação com um cidadão (fala e postura)."
+          },
+          {
+            "q": "Defina 'respeito' em serviço e dê 3 exemplos de fala correta em uma ocorrência."
+          },
+          {
+            "q": "Quais são 3 regras de ouro para não gerar 'flood' no rádio? Explique com exemplos."
+          },
+          {
+            "q": "Explique a diferença entre firmeza e grosseria durante uma ocorrência."
+          },
+          {
+            "q": "Explique o que não pode faltar em uma ocorrência para manter o RP realista."
+          },
+          {
+            "q": "Explique como o policial deve agir quando o rádio está 'quente' e todos querem falar."
+          },
+          {
+            "q": "Descreva um exemplo de abuso de autoridade no RP e como agir corretamente no lugar."
+          },
+          {
+            "q": "Explique como deve ser a postura de um policial em abordagem com um civil cooperativo."
+          },
+          {
+            "q": "Explique como agir ao receber ordem de um superior durante uma situação tensa."
+          },
+          {
+            "q": "Explique como deve ser a postura em abordagem com um civil agressivo, sem perder a conduta."
+          },
+          {
+            "q": "Defina 'conduta' no RP policial e explique por que ela é essencial para a PRF."
+          },
+          {
+            "q": "Explique por que 'fazer RP de policial' não é só prender e correr atrás de caixinha."
+          },
+          {
+            "q": "Como você finaliza uma ocorrência de forma limpa e profissional? Descreva passo a passo."
+          },
+          {
+            "q": "O que é 'quebra de procedimento'? Dê 2 exemplos e como prevenir."
+          },
+          {
+            "q": "Descreva 4 responsabilidades básicas de um policial PRF dentro do RP."
+          },
+          {
+            "q": "Cite 5 atitudes que prejudicam a imagem da PRF no RP e explique como evitar cada uma."
+          },
+          {
+            "q": "O que significa disciplina no batalhão? Dê 2 exemplos práticos dentro de patrulha."
+          },
+          {
+            "q": "Explique por que a conduta também inclui como você fala com seus companheiros de equipe."
+          },
+          {
+            "q": "Explique como agir quando você erra na ocorrência (ex: falou errado no rádio). O que faz?"
+          }
+        ],
+        "answers": [],
+        "startedAt": 1768282271924
+      },
+      "lastQuestions": {
+        "conduta": [
+          "qual e o impacto da ma conduta no rp",
+          "o respeito a hierarquia significa",
+          "o que nao e permitido no radio policial",
+          "o que e considerado postura inadequada em patrulhamento",
+          "o que caracteriza profissionalismo no rp policial",
+          "qual postura e correta ao falar com um civil",
+          "a disciplina no rp policial serve para",
+          "durante uma ocorrencia tensa o policial deve",
+          "qual atitude compromete a imagem da prf no rp",
+          "discussoes internas devem ocorrer",
+          "qual acao fortalece o rp policial",
+          "qual atitude e considerada antirp em uma abordagem policial",
+          "o que o policial nunca deve fazer em servico",
+          "a conduta policial deve ser mantida",
+          "em uma ocorrencia o policial deve agir com base em",
+          "no rp policial o que caracteriza uma conduta profissional adequada em uma ocorrencia",
+          "a conduta adequada ajuda a",
+          "durante uma ocorrencia qual e a prioridade do policial",
+          "o uso do radio deve ser",
+          "qual atitude demonstra falta de conduta"
+        ]
+      }
+    },
+    "598320601337430016": {
+      "curso": "sat tático",
+      "turma": "alfa",
+      "quizId": null,
+      "index": 2,
+      "score": 2,
+      "answers": {
+        "0": "B",
+        "1": "A"
+      },
+      "finished": {
+        "1": {
+          "score": 2,
+          "total": 2,
+          "passed": true,
+          "date": "2026-01-11T06:11:26.386Z"
+        }
+      },
+      "finalResult": null,
+      "courseName": "SAT Tático",
+      "moduleKey": "sat_a",
+      "progress": {
+        "sat_a": {
+          "status": "reproved",
+          "lastAttemptAt": 1768283176395,
+          "cooldownUntil": 0,
+          "pendingAt": 1768284492373,
+          "approvedAt": null,
+          "reprovedAt": 1768284586831,
+          "total": 20,
+          "submissions": {
+            "last": {
+              "submittedAt": 1768284492373,
+              "answers": [
+                {
+                  "q": "Explique como fazer perímetro externo e interno (diferença).",
+                  "answer": "Perimetro externo seria a parte de fora da area de atuação casa ou etc.., a interna possivelmente adentrar dentro da ocorrencia ou casa para explorar ou etc.."
+                },
+                {
+                  "q": "Descreva 3 erros táticos comuns e como evitá-los.",
+                  "answer": "agir sem comunicação,Falta de posicionamento,E a falta de respeito durante a operaçãoagir sem comunicação,Falta de posicionamento,E a falta de respeito durante a operação"
+                },
+                {
+                  "q": "Descreva como proteger reféns/civis durante ação tática.",
+                  "answer": "durante uma ação para protegir os civis a melhor forma e o posicionamento do local aonde eles estão presente assim posicionando eles em um local seguro"
+                },
+                {
+                  "q": "Descreva como lidar com falha de comunicação durante ação tática.",
+                  "answer": "pode ser bem recorrente na hora da ação entao pedimos a remodulação da radio para entender possivelmente"
+                },
+                {
+                  "q": "Descreva como fazer varredura em ambiente fechado (conceito e cuidado).",
+                  "answer": "varredura em ambiente fechado pode ser algo bem mais minimalista doque a externa sendo assim verificando ate os minimos detalhes"
+                },
+                {
+                  "q": "Explique como agir se o suspeito estiver armado e não obedecer (escalonamento).",
+                  "answer": "tem que ser efetuado a retirada da arma do individuo e o apreender"
+                },
+                {
+                  "q": "Descreva como fazer contenção sem excesso de força no RP.",
+                  "answer": "deve ser feita de forma calma e progressiva não agindo igual doido"
+                },
+                {
+                  "q": "Defina o objetivo do SAT A no RP e quais habilidades ele desenvolve.",
+                  "answer": "e atuar em ocorrencias de alto risco, como combate ao crime e etc.."
+                },
+                {
+                  "q": "Explique como manter disciplina sob estresse no RP (exemplos).",
+                  "answer": "possivelmente e manter a calma e usar o respeito na maioria das possibilidades podendo assim não prejudicar o proximo"
+                },
+                {
+                  "q": "Explique como planejar entrada em local suspeito com segurança (passo a passo).",
+                  "answer": "para uma boa entrada com a segurança de todos o principal e o posicionamento de cada guerreiro assim cada um podendo proteger o outro sem deixa ninguem para todos, pois possivelmente um local suspeito podem ocorrer qualquer coisa"
+                },
+                {
+                  "q": "Explique como avaliar risco antes de entrar (informações que você precisa).",
+                  "answer": "para podermos avaliar o risco devemos ficar com todas as informações atualizadas sobre, avaliando o local e todas as suspeitas"
+                },
+                {
+                  "q": "Crie um mini-plano de ação (3 etapas) para local com suspeito armado.",
+                  "answer": "isolamento e avaliação do local e verbalização e progressao controlada"
+                },
+                {
+                  "q": "Descreva como coordenar apoio (QRR) sem bagunçar o canal.",
+                  "answer": "mantendo apenas comunicações essencias sem flodar o radio, sendo assim informações objetivas"
+                },
+                {
+                  "q": "Explique como encerrar ação tática e organizar pós-ocorrência.",
+                  "answer": "ela deve ser encerrada depois da neutralização da ameaça e confirmar a segurança do ambiente e local"
+                },
+                {
+                  "q": "Explique como conduzir suspeito rendido com segurança até zona segura.",
+                  "answer": "deve se colocar ele na viatura e levar ate a zona segura com uma boa condução da viatura sem colocar eles em perigo"
+                },
+                {
+                  "q": "Descreva como agir em ameaça desconhecida (prioridades táticas).",
+                  "answer": "deve se priorizar a segurança de todos do ambiente mantendo a distançia e a boa com,"
+                },
+                {
+                  "q": "Explique como dividir equipe em dupla/trio e evitar fogo amigo.",
+                  "answer": "sempre mantendo o visual e a boa comunicação com seu bom posicionamento"
+                },
+                {
+                  "q": "Descreva como se posicionar em esquina/ângulo sem se expor.",
+                  "answer": "deve se usar a cobertura disponivel e usufluir da possibilidades dos angulos"
+                },
+                {
+                  "q": "Explique o que é comunicação silenciosa/sinais e quando usar.",
+                  "answer": "comunicação silenciosa pode ser usada em ambientes aonde não deve se fazer barulho algum usando a linguagem de sinais para se comunicar"
+                },
+                {
+                  "q": "Descreva como registrar uma ação tática no BO (o que não pode faltar).",
+                  "answer": "de forma clara e objetiva contendo horarios e localizações e equipes envolvidas com o desenvolvimento da ação"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "session": null
+    },
+    "880989287796064287": {
+      "courseName": "Formação Básica PRF",
+      "moduleKey": "conduta",
+      "turma": null,
+      "progress": {},
+      "session": null
+    },
+    "669037697440022553": {
+      "courseName": "SAT Tático",
+      "moduleKey": "sat_b",
+      "turma": null,
+      "progress": {
+        "abordagem": {
+          "score": 20,
+          "total": 20,
+          "status": "approved",
+          "lastAttemptAt": 1768269569686,
+          "cooldownUntil": 1768271369686,
+          "pendingAt": 1768269707555
+        },
+        "prisao": {
+          "score": 20,
+          "total": 20,
+          "status": "approved",
+          "lastAttemptAt": 1768269794686,
+          "cooldownUntil": 1768271594686,
+          "pendingAt": 1768269939538,
+          "approvedAt": 1768281478847
+        },
+        "bo": {
+          "score": 20,
+          "total": 20,
+          "status": "approved",
+          "lastAttemptAt": 1768269989368,
+          "cooldownUntil": 1768271789368,
+          "pendingAt": 1768270118498,
+          "approvedAt": 1768281489571
+        },
+        "sat_b": {
+          "status": "reproved",
+          "lastAttemptAt": 1768282981312,
+          "cooldownUntil": 0,
+          "pendingAt": 1768283976097,
+          "approvedAt": null,
+          "reprovedAt": 1768284181457,
+          "total": 20,
+          "submissions": {
+            "last": {
+              "submittedAt": 1768283976097,
+              "answers": [
+                {
+                  "q": "Descreva como reportar situação crítica ao comando (curto e completo).",
+                  "answer": "De forma clara, limpar e objetiva, falando o QTH, informando o grau da abordagem e etc."
+                },
+                {
+                  "q": "Explique como coordenar negociação (se houver) sem perder controle do perímetro.",
+                  "answer": "Quem pegou o comando da ação, denomina quem vai tomar frente de negociação, em quanto outros ficam em volta tomando conta do perimetro"
+                },
+                {
+                  "q": "Descreva como coordenar equipe com cobertura cruzada (conceito e aplicação).",
+                  "answer": "qualquer coisa"
+                },
+                {
+                  "q": "Explique como coordenar entrada por múltiplos pontos sem confundir equipe.",
+                  "answer": "falando pontos exatos de referencia, e mantendo comunicação limpa."
+                },
+                {
+                  "q": "Descreva como fazer evacuação de área e preservar civis.",
+                  "answer": "pedindo para afastar do perimetro de ocorrencia"
+                },
+                {
+                  "q": "Explique o que muda do SAT A para o SAT B em termos de exigência e risco.",
+                  "answer": "SAT A : motopatrulha SAT B: Veiculos 4 rodas"
+                },
+                {
+                  "q": "Explique como evitar decisões impulsivas em ação tática (disciplina).",
+                  "answer": "Mantendo o codigo de honra e diciplina da policia"
+                },
+                {
+                  "q": "Descreva como controlar multidão/curiosos em área de risco.",
+                  "answer": "pedindo para afastar da ocorrencia, mantendo cada steve em um ponto especifico da area"
+                },
+                {
+                  "q": "Descreva como lidar com fuga a pé em área urbana (tática + comunicação).",
+                  "answer": "desembarca da vtr, corre a pé atrás do individuo"
+                },
+                {
+                  "q": "Explique como manter cadeia de comando em ação crítica.",
+                  "answer": "dando prioridade em ouvir o comando"
+                },
+                {
+                  "q": "Descreva como montar perímetro e pontos de bloqueio com 2 viaturas.",
+                  "answer": "uma em cada ponta critica da rua ou local"
+                },
+                {
+                  "q": "Explique como agir se houver feridos (prioridade médica e segurança).",
+                  "answer": "sempre socorrer quem está machucado, ou ferido.. prioridades para os companheiros de farda"
+                },
+                {
+                  "q": "Crie um plano de ação para ocorrência com disparos e suspeito barricadado.",
+                  "answer": "nao ei"
+                },
+                {
+                  "q": "Explique como fazer abordagem de alto risco com veículo parado.",
+                  "answer": "nao sei"
+                },
+                {
+                  "q": "Descreva 3 sinais de que você deve recuar e pedir mais apoio.",
+                  "answer": "maior quantidade de suspeitos, suspeitos armados e local da ocorrencia"
+                },
+                {
+                  "q": "Explique como evitar ‘Rambo RP’ e manter realismo no SAT B.",
+                  "answer": "Evitar “Rambo RP” significa não agir sozinho ou de forma impulsiva. No SAT B, devo sempre seguir procedimentos, agir em equipe, respeitar a hierarquia, usar cobertura, comunicação via rádio e priorizar a segurança, mantendo o realismo policial."
+                },
+                {
+                  "q": "Explique como usar terreno/ambiente para vantagem tática no RP.",
+                  "answer": "usando, morros, desniveis, barricadas e paredes, como abrigo"
+                },
+                {
+                  "q": "Descreva como agir em confronto: cobertura, comunicação e prioridade.",
+                  "answer": "procurar abrigo, comunicar o visual do suspeito"
+                },
+                {
+                  "q": "Explique como encerrar ocorrência e coletar informações para BO completo.",
+                  "answer": "levando o suspeito até a civil, perguntando dados, coletando maximo de informação possivel"
+                },
+                {
+                  "q": "Descreva como fazer prisão em cenário de risco (algemar, isolar, retirar).",
+                  "answer": "algemando o suspeito, tirando da area de risco ou isolando a area, levando para a civil e prosseguindo de lá"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "session": null
+    },
+    "1441493339986989156": {
+      "courseName": "SAT Tático",
+      "moduleKey": "sat_a",
+      "turma": null,
+      "progress": {
+        "sat_a": {
+          "status": "in_progress",
+          "lastAttemptAt": 1768283145821,
+          "cooldownUntil": 1768284945821,
+          "pendingAt": null,
+          "approvedAt": null,
+          "reprovedAt": null,
+          "total": 20,
+          "submissions": {}
+        }
+      },
+      "session": null
+    }
+  },
+  "turmas": {
+    "alfa": {
+      "name": "ALFA",
+      "isOpen": true,
+      "members": [
+        "598320601337430016"
+      ]
+    }
+  },
+  "pendentes": {
+    "800130092973948988": {
+      "curso": "Formação Básica PRF",
+      "modulo": "Conduta",
+      "when": 1768188115682,
+      "pontos": 19,
+      "quizId": "1"
+    }
+  },
+  "ranking": {
+    "800130092973948988": 0
+  }
+}
